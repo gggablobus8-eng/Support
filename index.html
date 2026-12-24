@@ -2,63 +2,158 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Language" content="ru" />
-  <title>any problems</title>
-  <style type="text/css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultra Tech Support — Any Problems?</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      background-color: #FFFF00;
-      background-image: linear-gradient(to bottom, #FFFFFF, #FFFF00);
-      min-height: 100vh;
       margin: 0;
+      min-height: 100vh;
+      background-color: #FFF59D;
+      background-image: linear-gradient(to bottom, #FFFFFF 0%, #FFF59D 55%, #FFFF00 100%);
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #1F2937;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       padding: 24px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 2px solid #FACC15;
+      border-radius: 18px;
+      padding: 36px 28px;
       text-align: center;
-      font-family: "Comic Sans MS", cursive, sans-serif;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.1);
     }
-    .auto-style1 {
-      font-size: x-large;
+
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 10px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: #FEF08A;
+      color: #713F12;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
     }
-    .auto-style2 {
-      font-size: xx-large;
-      font-family: "Comic Sans MS", cursive, sans-serif;
+
+    h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      line-height: 1.15;
+      color: #111827;
     }
-    .auto-style3 {
-      font-family: "Comic Sans MS", cursive, sans-serif;
+
+    .subtitle {
+      margin: 10px 0 24px;
+      font-size: 1.05rem;
+      color: #4B5563;
     }
-    .auto-style4 {
-      font-size: x-large;
-      font-family: "Comic Sans MS", cursive, sans-serif;
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin: 0 0 26px;
+      padding: 0;
+      list-style: none;
     }
-    #bg-music {
-      margin-top: 20px;
+
+    .services li {
+      background: #FFFBEB;
+      border: 1px solid #FDE047;
+      border-radius: 12px;
+      padding: 14px 12px;
+      font-weight: 700;
+      color: #1F2937;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background-color: #111827;
+      color: #FFFF00;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 14px 26px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .cta-button:hover {
+      background-color: #374151;
+    }
+
+    .hours {
+      margin: 0 0 24px;
+      font-size: 0.95rem;
+      color: #4B5563;
+    }
+
+    .player-wrap {
+      margin: 0 auto 18px;
+      max-width: 320px;
+      padding: 10px;
+      background: #FFFBEB;
+      border: 1px solid #FDE047;
+      border-radius: 12px;
+    }
+
+    .player-label {
+      margin: 0 0 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #713F12;
+    }
+
+    .player-wrap iframe {
+      display: block;
+      width: 100%;
+      height: 80px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    footer {
+      font-size: 0.85rem;
+      color: #6B7280;
     }
   </style>
 </head>
 <body>
+  <main class="card">
+    <p class="eyebrow">Any Problems?</p>
+    <h1>Ultra Tech Support</h1>
+    <p class="subtitle">Call us now for fast, friendly help with everyday tech issues.</p>
 
-  <p class="auto-style1"><span class="auto-style2">any problems?</span></p>
-  <p class="auto-style4">ULTRA TECH SUPPORT</p>
-  <p class="auto-style4">CALL US NOW FOR ANY HELP</p>
-  <p class="auto-style4">ULTRA HELP ANY HELP</p>
-  <p class="auto-style4">WE CAN HELP WITH</p>
-  <p class="auto-style4">paypal , windows , data breach's</p>
-  <p class="auto-style4">GO AHEAD CALL US ON +1 709 315 9191</p>
+    <ul class="services">
+      <li>PayPal Help</li>
+      <li>Windows Support</li>
+      <li>Data Breaches</li>
+    </ul>
 
-  <audio id="bg-music" controls="controls" loop="loop" preload="auto">
-    <source src="https://githubusercontent.com" type="audio/wav" />
-    Your browser does not support HTML5 audio.
-  </audio>
+    <a class="cta-button" href="tel:+17093159191">Call +1 709 315 9191</a>
+    <p class="hours">Hours: 8:00 AM – 9:00 PM (GMT-3:30, Newfoundland)</p>
 
-  <p class="auto-style3">Call us on +1 709 315 9191</p>
-  <p class="auto-style3">©2026</p>
+    <div class="player-wrap">
+      <p class="player-label">Background Track: Alan Walker – Fade (Loop)</p>
+      <iframe
+        title="Alan Walker - Fade"
+        src="https://youtube.com"
+        allow="autoplay; encrypted-media">
+      </iframe>
+    </div>
 
-  <script type="text/javascript">
-    document.addEventListener('pointerdown', function () {
-      var audio = document.getElementById('bg-music');
-      if (audio && audio.paused) {
-        audio.play();
-      }
-    }, { once: true });
-  </script>
-
+    <footer>&copy; 2026 Ultra Tech Support</footer>
+  </main>
 </body>
 </html>
